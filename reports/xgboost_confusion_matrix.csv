@@ -1,0 +1,10 @@
+,Botnet,Brute Force,DDoS,DoS,Heartbleed,Infiltration,Normal,Port Scan,Web Attack
+Botnet,353,0,0,0,0,0,33,0,0
+Brute Force,0,1480,0,0,0,0,1,0,0
+DDoS,0,0,25431,0,0,0,6,0,0
+DoS,0,0,1,37262,0,0,20,1,44
+Heartbleed,0,0,0,0,2,0,0,0,0
+Infiltration,0,0,0,0,0,6,1,0,0
+Normal,1315,39,17,479,1,0,353420,223,3114
+Port Scan,0,0,0,7,0,0,1,18113,3
+Web Attack,0,0,0,2,0,0,6,0,410

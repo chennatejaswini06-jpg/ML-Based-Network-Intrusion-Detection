@@ -1,0 +1,53 @@
+{
+  "Protocol": {
+    "TCP (6)": 0,
+    "UDP (17)": 1
+  },
+  "Source_Port_Synthetic": {
+    "False": 0,
+    "True": 1
+  },
+  "Traffic_Classification": {
+    "Normal": 0,
+    "Malicious": 1
+  },
+  "Attack_Type (target)": {
+    "Botnet": 0,
+    "Brute Force": 1,
+    "DDoS": 2,
+    "DoS": 3,
+    "Heartbleed": 4,
+    "Infiltration": 5,
+    "Normal": 6,
+    "Port Scan": 7,
+    "Web Attack": 8
+  },
+  "Risk_Level": {
+    "Low": 0,
+    "Medium": 1,
+    "High": 2
+  },
+  "Anomaly_Detection": {
+    "No": 0,
+    "Yes": 1
+  },
+  "Alert_Generation": {
+    "No": 0,
+    "Yes": 1
+  },
+  "Security_Recommendation (code = same as its Attack_Type code)": {
+    "6": "No action needed. Continue routine traffic monitoring.",
+    "2": "1. Enable rate limiting and traffic filtering. 2. Identify and block the flooding source IPs. 3. Contact the ISP or DDoS protection service. 4. Monitor server load.",
+    "7": "1. Investigate the source IP address. 2. Check repeated connection attempts. 3. Review firewall logs. 4. Consider restricting the suspicious source after verification.",
+    "0": "1. Isolate the suspected infected host. 2. Check outbound connections to unknown servers. 3. Run malware scans. 4. Block the command-and-control addresses.",
+    "5": "1. Isolate the affected system. 2. Investigate for unauthorized access or data transfer. 3. Review user and endpoint activity. 4. Escalate to the security team.",
+    "8": "1. Review web server and application logs. 2. Check for SQL injection or XSS payloads. 3. Update the web application firewall rules. 4. Patch the affected application.",
+    "1": "1. Review failed login attempts and the source IP. 2. Enforce account lockout and strong passwords. 3. Enable multi-factor authentication. 4. Block the source after verification.",
+    "3": "1. Identify the source IP of the excessive requests. 2. Apply rate limiting on the targeted service. 3. Review firewall and server logs. 4. Block the source after verification.",
+    "4": "1. Patch or upgrade the vulnerable OpenSSL version. 2. Reissue certificates and rotate keys. 3. Reset affected credentials. 4. Review server logs for exploitation."
+  },
+  "Split": {
+    "train": 0,
+    "test": 1
+  }
+}

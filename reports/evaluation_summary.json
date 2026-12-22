@@ -1,0 +1,63 @@
+{
+  "test_rows": 441791,
+  "class_distribution_test": {
+    "0": 386,
+    "1": 1481,
+    "2": 25437,
+    "3": 37328,
+    "4": 2,
+    "5": 7,
+    "6": 358608,
+    "7": 18124,
+    "8": 418
+  },
+  "primary_model_by_macro_f1": "Random Forest",
+  "comparison_table": [
+    {
+      "model": "Random Forest",
+      "accuracy": 0.9934448642004929,
+      "macro_precision": 0.831842692586811,
+      "macro_recall": 0.9022559580953653,
+      "macro_f1": 0.8408137259917242,
+      "weighted_precision": 0.9963605497138952,
+      "weighted_recall": 0.9934448642004929,
+      "weighted_f1": 0.9946957317531498,
+      "train_time_seconds": 102.59,
+      "prediction_time_seconds": 5.5898,
+      "test_rows": 441791,
+      "selected_as_primary": true
+    },
+    {
+      "model": "XGBoost",
+      "accuracy": 0.9879716879701035,
+      "macro_precision": 0.7712659774623858,
+      "macro_recall": 0.970528742969344,
+      "macro_f1": 0.8041501734166645,
+      "weighted_precision": 0.9965958368403364,
+      "weighted_recall": 0.9879716879701035,
+      "weighted_f1": 0.9917218044494983,
+      "train_time_seconds": 291.59,
+      "prediction_time_seconds": 5.4814,
+      "test_rows": 441791,
+      "selected_as_primary": false
+    }
+  ],
+  "isolation_forest": {
+    "model": "Isolation Forest (Normal-vs-Attack)",
+    "accuracy": 0.7602667324594661,
+    "precision_attack": 0.4332407140885033,
+    "recall_attack": 0.8866114470504791,
+    "f1_attack": 0.5820593968762579,
+    "roc_auc": 0.8536614676253018,
+    "prediction_time_seconds": 18.0732,
+    "test_rows": 441791,
+    "test_normal_rows": 358608,
+    "test_attack_rows": 83183
+  },
+  "notes": [
+    "Evaluation performed on test rows only (Split == 1). No re-splitting.",
+    "Accuracy alone is misleading because Normal dominates (~81%). Macro metrics are emphasized.",
+    "Heartbleed (2 test rows) and Infiltration (7 test rows) have too few samples for reliable per-class metrics.",
+    "Permutation importance computed on a stratified sample of the test split for runtime feasibility (scoring=f1_macro)."
+  ]
+}

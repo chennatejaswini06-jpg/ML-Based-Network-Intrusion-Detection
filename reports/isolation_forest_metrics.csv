@@ -1,0 +1,2 @@
+model,accuracy,precision_attack,recall_attack,f1_attack,roc_auc,prediction_time_seconds,test_rows,test_normal_rows,test_attack_rows
+Isolation Forest (Normal-vs-Attack),0.7602667324594661,0.4332407140885033,0.8866114470504791,0.5820593968762579,0.8536614676253018,18.0732,441791,358608,83183
