@@ -1,0 +1,59 @@
+{
+  "features": [
+    "Protocol",
+    "Destination Port",
+    "Flow Duration",
+    "Total Forward Packets",
+    "Total Backward Packets",
+    "Total Forward Bytes",
+    "Total Backward Bytes",
+    "Flow Bytes per Second",
+    "Flow Packets per Second",
+    "Packet Length Mean",
+    "SYN Flag Count",
+    "ACK Flag Count",
+    "FIN Flag Count",
+    "RST Flag Count",
+    "Flow IAT Mean",
+    "Average Packet Size",
+    "Active Mean",
+    "Idle Mean"
+  ],
+  "target": "Attack_Type",
+  "split_column": "Split",
+  "n_train": 1767163,
+  "n_test": 441791,
+  "train_class_counts": {
+    "0": 1545,
+    "1": 5925,
+    "2": 101749,
+    "3": 149311,
+    "4": 9,
+    "5": 29,
+    "6": 1434430,
+    "7": 72494,
+    "8": 1671
+  },
+  "test_class_counts": {
+    "0": 386,
+    "1": 1481,
+    "2": 25437,
+    "3": 37328,
+    "4": 2,
+    "5": 7,
+    "6": 358608,
+    "7": 18124,
+    "8": 418
+  },
+  "timings_seconds": {
+    "random_forest_train_seconds": 102.59,
+    "xgboost_train_seconds": 291.59,
+    "isolation_forest_train_seconds": 4.54
+  },
+  "random_state": 42,
+  "notes": [
+    "Data was used as-is (already preprocessed). No re-cleaning, re-scaling, or re-splitting.",
+    "Isolation Forest trained on Normal (Attack_Type==6) training rows only.",
+    "Heartbleed and Infiltration have too few samples for reliable metrics."
+  ]
+}

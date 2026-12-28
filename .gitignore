@@ -6,10 +6,6 @@ __pycache__/
 venv/
 .env
 
-# Large data / generated artifacts (too large for GitHub)
-data/
-models/
-
 # OS/editor
 .DS_Store
 Thumbs.db
